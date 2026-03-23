@@ -1,0 +1,15 @@
+.split-text {
+  display: inline;
+}
+
+.split-text-item {
+  display: inline-block;
+  opacity: 0;
+  transform: var(--initial-transform);
+  transition: all 0.3s ease-out;
+}
+
+.split-text-item.visible {
+  opacity: 1;
+  transform: translate(0);
+}

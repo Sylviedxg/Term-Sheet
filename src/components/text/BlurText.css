@@ -1,0 +1,17 @@
+.blur-text {
+  display: inline;
+}
+
+.blur-text-item {
+  display: inline-block;
+  opacity: 0;
+  filter: blur(10px);
+  transform: translateY(10px);
+  transition: all 0.4s ease-out;
+}
+
+.blur-text-item.visible {
+  opacity: 1;
+  filter: blur(0);
+  transform: translateY(0);
+}
